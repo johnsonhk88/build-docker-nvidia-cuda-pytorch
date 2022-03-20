@@ -1,0 +1,1 @@
+docker build -t johnsonhk88/nvidia-cuda-pytorch:v1.0 .
