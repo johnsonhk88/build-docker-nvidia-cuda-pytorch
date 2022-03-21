@@ -14,7 +14,8 @@ RUN apt-get update && apt-get install -y \
     vim \
     python3-pip \
     nano \
-    git
+    git \
+    v4l-utils
 
 
 # alias python='python3'
@@ -32,7 +33,8 @@ RUN pip3 install \
     pandas \
     joblib \
     pandas-profiling \
-    opencv-python
+    opencv-python \
+    imutils
 
 # install pytorch 1.11  for cuda11.3 
 RUN pip3 install \

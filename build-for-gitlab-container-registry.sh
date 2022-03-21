@@ -1,0 +1,1 @@
+docker build -t registry.gitlab.com/johnsonhk88/build-docker-nvidia-cuda-pytorch:v1.0  -t registry.gitlab.com/johnsonhk88/build-docker-nvidia-cuda-pytorch .

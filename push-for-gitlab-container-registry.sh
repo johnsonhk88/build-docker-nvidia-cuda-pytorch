@@ -1,0 +1,1 @@
+docker push registry.gitlab.com/johnsonhk88/build-docker-nvidia-cuda-pytorch:v1.0 
