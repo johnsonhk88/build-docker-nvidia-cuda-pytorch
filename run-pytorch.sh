@@ -1,3 +1,4 @@
+xhost +
 docker run \
     --rm \
     --gpus all \
@@ -9,4 +10,4 @@ docker run \
     -v "${PWD}/apps":/home/apps/ \
     -e DISPLAY=${DISPLAY:-:0} \
     -p 9898:8888 \
-    johnsonhk88/nvidia-cuda-pytorch:v1.0
+    johnsonhk88/nvidia-cuda-pytorch:v1.1
