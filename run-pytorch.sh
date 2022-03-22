@@ -9,5 +9,5 @@ docker run \
     -v /tmp/.X11-unix:/tmp/.X11-unix \
     -v "${PWD}/apps":/home/apps/ \
     -e DISPLAY=${DISPLAY:-:0} \
-    -p 9898:8888 \
+    -p 9898:9898 \
     johnsonhk88/nvidia-cuda-pytorch:v1.1

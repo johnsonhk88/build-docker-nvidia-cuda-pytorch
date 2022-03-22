@@ -34,7 +34,8 @@ RUN pip3 install \
     joblib \
     pandas-profiling \
     opencv-python \
-    imutils
+    imutils \
+    scikit-image
 
 # install pytorch 1.11  for cuda11.3 
 RUN pip3 install \
@@ -43,5 +44,5 @@ RUN pip3 install \
     torchaudio==0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html
 
 
-CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--allow-root", "--no-browser"]
+CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=9898", "--allow-root", "--no-browser"]
 EXPOSE 9898
