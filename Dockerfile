@@ -32,7 +32,20 @@ COPY requirements.txt ./requirements.txt
 RUN ln -s /usr/bin/python3 /usr/bin/python
 
 #RUN echo "Install pip package"
+#https://pytorch.org/
+# install pytorch 1.11  for cuda11.3 
+# RUN pip3 install \
+#     torch==1.11.0+cu113 \
+#     torchvision==0.12.0+cu113 \
+#     torchaudio==0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html
+#instll pytorch 2.0.1 for cuda11.8 stable version 
 
+RUN pip3 install \
+    torch torchvision \
+    torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+#install tensorflow  gpu version
+RUN python3 -m pip install tensorflow[and-cuda]
 
 #install pip package 
 RUN pip3 install -r requirements.txt
@@ -51,16 +64,7 @@ RUN pip3 install -r requirements.txt
 #     imutils \
 #     scikit-image
 
-#https://pytorch.org/
-# install pytorch 1.11  for cuda11.3 
-# RUN pip3 install \
-#     torch==1.11.0+cu113 \
-#     torchvision==0.12.0+cu113 \
-#     torchaudio==0.11.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html
-#instll pytorch 2.0.1 for cuda11.8 stable version 
-RUN pip3 install \
-    torch torchvision \
-    torchaudio --index-url https://download.pytorch.org/whl/cu118
+
 
 
 CMD ["jupyter", "lab", "--ip=0.0.0.0", "--port=9898", "--allow-root", "--no-browser"]
