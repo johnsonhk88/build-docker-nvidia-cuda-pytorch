@@ -1,0 +1,1 @@
+docker build -f Dockerfile-Pytorch-Tensorflow-LLM -t johnsonhk88/nvidia-cuda-pytorch-tensorflow-llm .

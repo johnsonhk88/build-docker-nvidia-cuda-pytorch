@@ -1,0 +1,66 @@
+numpy
+jupyterlab
+scikit-learn
+numpy-financial
+nltk
+matplotlib
+pandas
+joblib
+pandas-profiling
+imutils
+scikit-image
+tensorflow-hub
+packaging
+calmap 
+pyarrow 
+pymongoarrow
+pymongo[srv] 
+opencv-python
+httpx 
+plotly 
+plotly-express
+seaborn
+folium
+pywaffle
+dash
+dash_bootstrap_components
+urllib3
+Scrapy 
+requests 
+html5lib 
+yfinance
+urllib3
+prophet
+pmdarima
+xgboost
+mediapy
+ipympl # interactive matplotlib
+pyspark
+opencv-python-headless # CPU version
+einops # libary for Flexible and powerful tensor operations for readable and reliable code
+remotezip
+tqdm
+mediapipe
+memory-profiler
+
+
+transformers # for hugging face
+datasets # for NLP
+# # NLP 
+
+gensim
+spacy 
+pytorch-pretrained-bert # BERT for pytorch 
+torchdata # for NLP pyTorch
+evaluate # for LLMs Evaluate
+peft # for LLMs (Parameter-Efficient Fine-Tuning)
+trl # for LLMs (Transformer Reinforcement Learning)
+rouge_score # ==0.1.2  for  # LLM (ROUGE metric)
+loralib  # ==0.1.1  # for LLM
+accelerate # pytorch accelerator multiple gpu
+sentence-transformers # NLP embeddeding 
+tweepy
+TwitterSearch
+unidecode
+langdetect
+langid
