@@ -22,7 +22,9 @@ RUN apt-get update && apt-get install -y \
     git \
     v4l-utils \
     ffmpeg \
-    graphviz
+    graphviz \
+    curl \
+    unzip
 
 
 COPY requirements.txt ./requirements.txt
