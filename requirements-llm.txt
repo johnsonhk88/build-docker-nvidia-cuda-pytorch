@@ -64,3 +64,10 @@ TwitterSearch
 unidecode
 langdetect
 langid
+
+bitsandbytes # Much support CUDA
+# # xformers 
+langchain 
+openai
+huggingface-hub
+# langchain-experimental
