@@ -42,6 +42,7 @@ remotezip
 tqdm
 mediapipe
 memory-profiler
+dlai-tools
 
 
 transformers # for hugging face
@@ -71,3 +72,8 @@ langchain
 openai
 huggingface-hub
 # langchain-experimental
+
+# UI 
+streamlit  
+python-dotenv
+wikipedia

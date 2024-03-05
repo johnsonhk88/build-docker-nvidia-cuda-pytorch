@@ -42,4 +42,4 @@ remotezip
 tqdm
 mediapipe
 memory-profiler
-   
+dlai-tools   
