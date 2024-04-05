@@ -77,3 +77,10 @@ huggingface-hub
 streamlit  
 python-dotenv
 wikipedia
+
+#Audio synthic  
+pydub
+faker # genrate fake data synthic
+
+#VectorDB
+chromadb
