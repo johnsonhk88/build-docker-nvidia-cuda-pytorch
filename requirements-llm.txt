@@ -43,6 +43,7 @@ tqdm
 mediapipe
 memory-profiler
 dlai-tools
+torch-summary # summary of pytorch model
 
 
 transformers # for hugging face
@@ -77,6 +78,7 @@ huggingface-hub
 streamlit  
 python-dotenv
 wikipedia
+gradio
 
 #Audio synthic  
 pydub

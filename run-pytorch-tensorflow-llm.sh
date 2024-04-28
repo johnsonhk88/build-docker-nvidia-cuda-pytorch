@@ -10,4 +10,5 @@ docker run \
     -v "${PWD}/apps":/home/apps/ \
     -e DISPLAY=${DISPLAY:-:0} \
     -p 9898:9898 \
+    -p 6006:6006 \
     johnsonhk88/nvidia-cuda-pytorch-tensorflow-llm
