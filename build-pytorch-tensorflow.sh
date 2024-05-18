@@ -1,1 +1,1 @@
-docker build -f Dockerfile-Pytorch-Tensorflow -t johnsonhk88/nvidia-cuda-pytorch-tensorflow .
+docker build -f Dockerfile-Pytorch-Tensorflow -t johnsonhk88/nvidia-cuda-pytorch-tensorflow .  --progress=plain

@@ -66,7 +66,6 @@ TwitterSearch
 unidecode
 langdetect
 langid
-
 bitsandbytes # Much support CUDA
 # # xformers 
 langchain 
@@ -83,6 +82,7 @@ gradio
 #Audio synthic  
 pydub
 faker # genrate fake data synthic
-
+# -----------------------
 #VectorDB
-chromadb
+# chromadb # new version build not success, but can install after build inside the jupyterlab
+qdrant-client

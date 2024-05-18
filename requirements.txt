@@ -42,4 +42,5 @@ remotezip
 tqdm
 mediapipe
 memory-profiler
-dlai-tools   
+dlai-tools
+torch-summary # summary of pytorch model   
