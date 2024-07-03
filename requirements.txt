@@ -44,3 +44,7 @@ mediapipe
 memory-profiler
 dlai-tools
 torch-summary # summary of pytorch model   
+
+
+# SQL
+ipython-sql

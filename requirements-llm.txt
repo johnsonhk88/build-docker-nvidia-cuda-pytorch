@@ -86,3 +86,14 @@ faker # genrate fake data synthic
 #VectorDB
 # chromadb # new version build not success, but can install after build inside the jupyterlab
 qdrant-client
+
+# SQL
+ipython-sql
+
+
+# new LLM library
+wandb
+deepeval
+weave 
+trulens 
+trulens-eval
