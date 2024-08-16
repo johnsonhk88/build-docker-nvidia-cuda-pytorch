@@ -43,7 +43,8 @@ tqdm
 mediapipe
 memory-profiler
 dlai-tools
-torch-summary # summary of pytorch model   
+torch-summary # summary of pytorch model
+timm # pytorch image models   
 
 
 # SQL
