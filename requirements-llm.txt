@@ -62,11 +62,11 @@ rouge_score # ==0.1.2  for  # LLM (ROUGE metric)
 loralib  # ==0.1.1  # for LLM
 accelerate # pytorch accelerator multiple gpu
 sentence-transformers # NLP embeddeding 
-tweepy
-TwitterSearch
-unidecode
-langdetect
-langid
+# tweepy
+# TwitterSearch
+# unidecode
+# langdetect
+# langid
 bitsandbytes # Much support CUDA
 # # xformers 
 langchain 
@@ -77,24 +77,24 @@ huggingface-hub
 # UI 
 streamlit  
 python-dotenv
-wikipedia
+# wikipedia
 gradio
 
 #Audio synthic  
-pydub
-faker # genrate fake data synthic
+# pydub
+# faker # genrate fake data synthic
 # -----------------------
 #VectorDB
 # chromadb # new version build not success, but can install after build inside the jupyterlab
-qdrant-client
+# qdrant-client
 
 # SQL
 ipython-sql
-
+aiohttp
 
 # new LLM library
-wandb
-deepeval
-weave 
-trulens 
-trulens-eval
+# wandb
+# deepeval
+# weave 
+# trulens 
+# trulens-eval

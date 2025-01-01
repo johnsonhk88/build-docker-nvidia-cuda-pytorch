@@ -1,0 +1,46 @@
+numpy
+jupyterlab
+scikit-learn
+numpy-financial
+nltk
+matplotlib
+pandas
+joblib
+pandas-profiling
+imutils
+scikit-image
+tensorflow-hub
+packaging
+calmap 
+pyarrow 
+pymongoarrow
+pymongo[srv] 
+opencv-python
+httpx 
+plotly 
+plotly-express
+seaborn
+folium
+dash
+dash_bootstrap_components
+urllib3
+Scrapy 
+requests 
+html5lib 
+yfinance
+urllib3
+prophet
+pmdarima
+xgboost
+mediapy
+ipympl # interactive matplotlib
+pyspark
+opencv-python-headless # CPU version
+tqdm
+torch-summary # summary of pytorch model
+timm # pytorch image models   
+
+
+# SQL
+ipython-sql
+aiohttp

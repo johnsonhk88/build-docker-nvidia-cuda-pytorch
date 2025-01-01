@@ -27,7 +27,8 @@ RUN apt-get update && apt-get install -y \
     graphviz \
     curl \
     unzip \
-    r-base
+    r-base \
+    wget
 
 COPY requirements-llm.txt ./requirements.txt
 
@@ -51,10 +52,15 @@ RUN ln -s /usr/bin/python3 /usr/bin/python
 # # RUN python3 -m pip install tensorflow==2.13.*
 # RUN pip3 install  nvidia-cudnn-cu12 tensorflow==2.13.0
 
-RUN pip3 install \
-    torch torchvision \
-    torchaudio 
+# RUN pip3 install \
+#     torch torchvision \
+#     torchaudio 
     #--index-url https://download.pytorch.org/whl/cu118 # for cuda 11.8
+
+# Pytorch for cuda 12.4
+RUN pip3 install torch \
+    torchvision torchaudio \
+    --index-url https://download.pytorch.org/whl/cu124 
 
 #install tensorflow  gpu version
 RUN python3 -m pip install tensorflow[and-cuda]

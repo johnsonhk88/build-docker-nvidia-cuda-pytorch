@@ -49,3 +49,4 @@ timm # pytorch image models
 
 # SQL
 ipython-sql
+aiohttp
