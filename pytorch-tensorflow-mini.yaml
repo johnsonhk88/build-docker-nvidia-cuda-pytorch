@@ -1,0 +1,48 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cuda-jupyter
+  labels:
+    app: cuda-jupyter
+spec:
+  containers:
+  - name: jupyter-lab
+    image: nvidia/cuda:12.6.0-cudnn-devel-ubuntu22.04
+    workingDir: /home/apps/
+    command: ["jupyter"]
+    args: ["lab", "--ip=0.0.0.0", "--port=9898", "--allow-root", "--no-browser"]
+    ports:
+    - containerPort: 9898
+    env:
+    - name: DEBIAN_FRONTEND
+      value: "noninteractive"
+    - name: SHELL
+      value: "/bin/bash"
+    volumeMounts:
+    - name: app-home
+      mountPath: /home/apps
+    securityContext:
+      runAsUser: 0   # Run as root user to match Dockerfile USER root
+  initContainers:
+  - name: setup-environment
+    image: nvidia/cuda:12.6.0-cudnn-devel-ubuntu22.04
+    workingDir: /home/apps
+    command:
+    - /bin/bash
+    - -c
+    - |
+      apt-get update && apt-get install -y apt-utils vim python3-pip nano git v4l-utils ffmpeg graphviz curl unzip wget && \
+      ln -s /usr/bin/python3 /usr/bin/python && \
+      echo "Installing python packages..." && \
+      pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124 && \
+      python3 -m pip install tensorflow[and-cuda] && \
+      pip3 install -r requirements-mini.txt
+    env:
+    - name: DEBIAN_FRONTEND
+      value: "noninteractive"
+    volumeMounts:
+    - name: app-home
+      mountPath: /home/apps
+  volumes:
+  - name: app-home
+    emptyDir: {}

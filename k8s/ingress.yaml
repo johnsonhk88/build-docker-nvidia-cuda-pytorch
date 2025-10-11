@@ -1,0 +1,35 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: jupyter
+  annotations:
+    cert-manager.io/cluster-issuer: zerossl-prod
+    nginx.ingress.kubernetes.io/proxy-body-size: "0"
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - jupyter.c1-389a8e0c7dfc.ing.zw1.paratera.com
+        - app.c1-389a8e0c7dfc.ing.zw1.paratera.com
+      secretName: jupyter-tls
+  rules:
+    - host: jupyter.c1-389a8e0c7dfc.ing.zw1.paratera.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: jupyter
+                port:
+                  number: 80
+    - host: app.c1-389a8e0c7dfc.ing.zw1.paratera.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: jupyter
+                port:
+                  number: 8080

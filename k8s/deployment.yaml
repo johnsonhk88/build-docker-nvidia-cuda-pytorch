@@ -1,0 +1,57 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jupyter
+spec:
+  strategy:
+    type: Recreate
+  replicas: 1
+  selector:
+    matchLabels:
+      name: jupyter
+  template:
+    metadata:
+      labels:
+        name: jupyter
+    spec:
+      containers:
+        - name: jupyter
+          image: nvcr.io/nvidia/pytorch:24.01-py3
+          command:
+          - jupyter
+          - lab
+          - --allow-root
+          - --no-browser
+          - --ip=0.0.0.0
+          - --NotebookApp.token=gn47wk9tsar2e3bxwwfn7kha2d64jy
+          env:
+          - name: JUPYTER_PORT
+            value: '8888'
+          ports:
+            - name: http
+              containerPort: 8888
+              protocol: TCP
+          resources:
+            limits:
+              cpu: 10
+              memory: 60Gi
+              nvidia.com/gpu: 1
+          volumeMounts:
+            - name: data
+              mountPath: /workspace
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: jupyter
+      tolerations:
+        - key: nvidia.com/gpu
+          operator: Exists
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: nvidia.com/gpu
+                operator: In
+                values:
+                  - rtx-3080
