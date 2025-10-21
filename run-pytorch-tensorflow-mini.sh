@@ -10,4 +10,6 @@ docker run \
     -v "${PWD}/apps":/home/apps/ \
     -e DISPLAY=${DISPLAY:-:0} \
     -p 9898:9898 \
+    --network="host" \
+    --add-host=host.docker.internal:host-gateway \
     johnsonhk88/nvidia-cuda-pytorch-tensorflow-mini

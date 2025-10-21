@@ -1,7 +1,7 @@
 # https://hub.docker.com/r/nvidia/cuda base image
-# FROM nvidia/cuda:11.4.2-cudnn8-devel-ubuntu20.04
-# FROM nvidia/cuda:12.2.0-devel-ubuntu22.04
-FROM nvidia/cuda:12.6.0-cudnn-devel-ubuntu22.04 
+# FROM nvidia/cuda:12.6.0-cudnn-devel-ubuntu22.04
+# FROM nvidia/cuda:13.0.1-cudnn-devel-ubuntu22.04
+FROM nvidia/cuda:12.8.1-cudnn-devel-ubuntu22.04
 
 ARG DEBIAN_FRONTEND=noninteractive
 
@@ -47,9 +47,6 @@ RUN ln -s /usr/bin/python3 /usr/bin/python
 #     torchaudio --index-url https://download.pytorch.org/whl/cu118
 
 
-# #for install tensorflow 2.13.x
-# # RUN python3 -m pip install tensorflow==2.13.*
-# RUN pip3 install  nvidia-cudnn-cu12 tensorflow==2.13.0
 
 # RUN pip3 install \
 #     torch torchvision \
@@ -57,9 +54,11 @@ RUN ln -s /usr/bin/python3 /usr/bin/python
 #     #--index-url https://download.pytorch.org/whl/cu118 # for cuda 11.8
 
 # Pytorch for cuda 12.4
-RUN pip3 install torch \
-    torchvision torchaudio \
-    --index-url https://download.pytorch.org/whl/cu124 
+# RUN pip3 install torch \
+#     torchvision torchaudio \
+#     --index-url https://download.pytorch.org/whl/cu124 
+# Pytorch for cuda 12.8
+RUN pip3 install torch torchvision 
 
 #install tensorflow  gpu version
 RUN python3 -m pip install tensorflow[and-cuda]
